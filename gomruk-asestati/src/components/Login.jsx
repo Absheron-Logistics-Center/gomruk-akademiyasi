@@ -33,7 +33,7 @@ export default function Login({ onLogin }) {
       <img src={BgLogin} alt="" />
       <form className="login-card" onSubmit={submit}>
         <img src={Logo} alt="Abşeron Logistika Mərkəzi" />
-        <h1>GÖMRÜK AKADEMİYASI</h1>
+        <h1>GÖMRÜK ATTESTASİYA</h1>
         <div className="sub">Adınızı yazıb daxil olun. Test nəticələriniz bu adla saxlanılır.</div>
         <div className="field">
           <label htmlFor="ga-user">Adınız</label>

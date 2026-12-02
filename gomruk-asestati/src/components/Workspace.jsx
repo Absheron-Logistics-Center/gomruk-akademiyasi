@@ -145,7 +145,7 @@ export default function Workspace({ active, kicker, title, seg, nav, fill, child
     <div className="shell">
       <button className="brand" onClick={() => go('/')} title="Birinci dərs">
         <span className="brand-mark"><BookOpen size={16} strokeWidth={2.2} /></span>
-        <span>Gömrük Akademiyası</span>
+        <span>Gömrük Attestasiya</span>
       </button>
 
       <header className="bar">
@@ -176,7 +176,7 @@ export default function Workspace({ active, kicker, title, seg, nav, fill, child
       {drawer && <div className="side-scrim" onClick={() => setDrawer(false)} />}
       <aside className={`side ${drawer ? 'show' : ''}`} aria-label="Dərslər">
         <div className="side-head">
-          <span className="side-brand"><span className="brand-mark"><BookOpen size={15} strokeWidth={2.2} /></span>Gömrük Akademiyası</span>
+          <span className="side-brand"><span className="brand-mark"><BookOpen size={15} strokeWidth={2.2} /></span>Gömrük Attestasiya</span>
           <button className="side-close" onClick={() => setDrawer(false)} aria-label="Bağla"><X size={17} /></button>
         </div>
         <div className="side-tools">
