@@ -2,10 +2,15 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/index.js": { "maxDuration": 60 }
+    "api/*.js": { "maxDuration": 60 }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.js" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/api/ms/callback", "destination": "/api/akademiyasi?path=/api/ms/callback" },
+    { "source": "/akademiyasi/api/(.*)", "destination": "/api/akademiyasi?path=/api/$1" },
+    { "source": "/asestati/api/(.*)", "destination": "/api/asestati?path=/api/$1" },
+    { "source": "/akademiyasi", "destination": "/akademiyasi/index.html" },
+    { "source": "/akademiyasi/", "destination": "/akademiyasi/index.html" },
+    { "source": "/asestati", "destination": "/asestati/index.html" },
+    { "source": "/asestati/", "destination": "/asestati/index.html" }
   ]
 }
